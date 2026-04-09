@@ -1,7 +1,7 @@
 
 ---
 
-# 🧮 3. Qt Calculator — README
+# 🧮 Qt Calculator — README
 
 # Qt Calculator
 
