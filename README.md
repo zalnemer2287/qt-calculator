@@ -3,7 +3,6 @@
 
 # 🧮 3. Qt Calculator — README
 
-```md
 # Qt Calculator
 
 A desktop calculator application built with C++ and Qt.
@@ -34,8 +33,8 @@ A desktop calculator application built with C++ and Qt.
 1. Install Qt and Qt Creator
 2. Clone or download this repository
 3. Open the `.pro` file
-3. Configure project (Desktop Kit)
-4. Click Run
+4. Configure project (Desktop Kit)
+5. Click Run
 
 ### Option 2 (Command Line)
 
